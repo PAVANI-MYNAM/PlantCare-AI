@@ -1,0 +1,32 @@
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset files - do not upload
+data/
+
+# Uploaded files and temporary application data
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Intermediate model checkpoints
+models/plantcare_initial_best.weights.h5
+models/plantcare_finetuned_best.weights.h5

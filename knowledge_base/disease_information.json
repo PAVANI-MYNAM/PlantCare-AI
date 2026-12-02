@@ -1,0 +1,123 @@
+
+{
+  "Pepper__bell___Bacterial_spot": {
+    "plant": "Bell pepper",
+    "condition": "Bacterial spot",
+    "symptoms": "Small water-soaked spots may appear on leaves and can become dark, sometimes with yellow halos. Spots may also occur on stems and fruit. Severe infection can cause leaf drop and fruit blemishes.",
+    "causes": "Bacterial infection commonly associated with Xanthomonas species. Disease can spread through splashing water, contaminated tools, infected plant material, and handling wet plants.",
+    "prevention": "Use clean seed and healthy transplants, avoid working among wet plants, improve airflow, sanitize tools, and remove infected plant debris. Avoid overhead watering when possible.",
+    "management": "Remove badly affected plant material and keep foliage as dry as practical. Confirm the diagnosis locally before considering any plant-protection product; follow its label and local agricultural guidance."
+  },
+  "Pepper__bell___healthy": {
+    "plant": "Bell pepper",
+    "condition": "Healthy",
+    "symptoms": "The image is classified as healthy by the model. No clear disease symptoms are identified from this class label.",
+    "causes": "No disease cause is indicated by this healthy class.",
+    "prevention": "Maintain balanced watering, good airflow, suitable nutrition, and regular inspection. Use clean tools and healthy planting material.",
+    "management": "Continue routine care and monitor new growth. A healthy prediction does not guarantee that the entire plant is disease-free."
+  },
+  "Potato___Early_blight": {
+    "plant": "Potato",
+    "condition": "Early blight",
+    "symptoms": "Older leaves often develop brown to dark lesions with concentric rings, sometimes described as a target pattern. Yellowing and leaf drop may occur as the disease progresses.",
+    "causes": "Usually caused by the fungus Alternaria solani. Disease development is favored by susceptible plants, leaf wetness, and stressful growing conditions.",
+    "prevention": "Rotate away from potatoes and tomatoes, remove infected crop debris, use healthy seed tubers, maintain appropriate spacing, and avoid prolonged leaf wetness.",
+    "management": "Remove heavily affected leaves when practical and manage crop debris. Use locally approved disease-management measures only after confirming the diagnosis and following label directions."
+  },
+  "Potato___Late_blight": {
+    "plant": "Potato",
+    "condition": "Late blight",
+    "symptoms": "Leaf lesions may appear water-soaked and expand rapidly. In humid conditions, pale growth may occur near lesion edges; tubers can develop firm, brown or reddish-brown decay.",
+    "causes": "Caused by the oomycete Phytophthora infestans. Cool, humid weather and prolonged leaf wetness can favor rapid spread.",
+    "prevention": "Use healthy seed tubers, destroy volunteer potato plants and cull piles, provide airflow, and monitor local late-blight alerts.",
+    "management": "Act promptly because late blight can spread quickly. Separate suspect plants or tubers, avoid moving wet plant material, and seek local agricultural advice for confirmation and approved control measures."
+  },
+  "Potato___healthy": {
+    "plant": "Potato",
+    "condition": "Healthy",
+    "symptoms": "The image is classified as healthy by the model. No clear disease symptoms are identified from this class label.",
+    "causes": "No disease cause is indicated by this healthy class.",
+    "prevention": "Use healthy seed tubers, rotate crops, maintain appropriate watering and nutrition, and inspect plants regularly.",
+    "management": "Continue routine crop care and monitor new growth. A healthy prediction does not guarantee that the entire plant is disease-free."
+  },
+  "Tomato__Target_Spot": {
+    "plant": "Tomato",
+    "condition": "Target spot",
+    "symptoms": "Brown lesions may develop on leaves, often with concentric rings. Lesions can enlarge and merge, causing yellowing and leaf loss; fruit may also show sunken or irregular spots.",
+    "causes": "Often associated with the fungus Corynespora cassiicola. Warm, humid conditions and prolonged leaf wetness can favor disease development.",
+    "prevention": "Improve airflow, avoid overhead irrigation where possible, remove infected debris, rotate crops, and avoid handling plants while wet.",
+    "management": "Remove badly affected leaves when practical and reduce leaf wetness. Confirm the cause because target spot can resemble other tomato leaf diseases."
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "plant": "Tomato",
+    "condition": "Tomato mosaic virus",
+    "symptoms": "Leaves may show light and dark green mottling or a mosaic pattern, distortion, and reduced growth. Fruit may be uneven or discolored.",
+    "causes": "Caused by Tomato mosaic virus. It can spread mechanically through contaminated hands, tools, and plant contact; infected seed or transplants may also be sources.",
+    "prevention": "Use virus-free seed and transplants, clean tools and hands, remove infected plants carefully, and avoid tobacco contamination when handling plants.",
+    "management": "There is no curative treatment for an infected plant. Remove and dispose of infected plants according to local guidance, and sanitize tools before handling healthy plants."
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "plant": "Tomato",
+    "condition": "Tomato yellow leaf curl virus",
+    "symptoms": "Leaves may curl upward, become yellow, and appear smaller. Plants may be stunted and produce fewer flowers or fruit.",
+    "causes": "Caused by Tomato yellow leaf curl virus and commonly spread by whiteflies. Symptoms can resemble nutrient or water stress.",
+    "prevention": "Use healthy transplants, monitor and manage whiteflies, remove infected volunteer plants, and use locally suitable exclusion or reflective-mulch practices where appropriate.",
+    "management": "Remove strongly symptomatic plants when practical to reduce sources of infection. Manage whiteflies using integrated pest-management guidance and confirm diagnosis locally."
+  },
+  "Tomato_Bacterial_spot": {
+    "plant": "Tomato",
+    "condition": "Bacterial spot",
+    "symptoms": "Small dark, water-soaked spots may develop on leaves, often with yellowing around them. Stems and fruit can develop raised or scabby lesions.",
+    "causes": "Caused by bacterial species in the Xanthomonas group. It can spread through splashing water, contaminated tools, infected seed, and handling wet plants.",
+    "prevention": "Use clean seed and transplants, rotate crops, remove infected debris, sanitize tools, and avoid working among wet plants.",
+    "management": "Reduce leaf wetness and remove badly affected material when practical. Confirm the diagnosis because bacterial spot can resemble fungal diseases."
+  },
+  "Tomato_Early_blight": {
+    "plant": "Tomato",
+    "condition": "Early blight",
+    "symptoms": "Older leaves commonly develop brown lesions with concentric rings and yellowing around them. Lower leaves may die and fall as symptoms progress.",
+    "causes": "Usually caused by Alternaria species, especially Alternaria linariae (also known as A. tomatophila) and A. solani. Disease is favored by leaf wetness and stressed plants.",
+    "prevention": "Rotate crops, remove infected debris, use mulch to reduce soil splash, provide airflow, and avoid prolonged leaf wetness.",
+    "management": "Remove heavily affected lower leaves when practical and manage crop debris. Confirm the diagnosis before using any plant-protection product."
+  },
+  "Tomato_healthy": {
+    "plant": "Tomato",
+    "condition": "Healthy",
+    "symptoms": "The image is classified as healthy by the model. No clear disease symptoms are identified from this class label.",
+    "causes": "No disease cause is indicated by this healthy class.",
+    "prevention": "Maintain balanced watering, good airflow, suitable nutrition, and regular inspection. Use clean tools and healthy planting material.",
+    "management": "Continue routine care and monitor new growth. A healthy prediction does not guarantee that the entire plant is disease-free."
+  },
+  "Tomato_Late_blight": {
+    "plant": "Tomato",
+    "condition": "Late blight",
+    "symptoms": "Leaf lesions can appear water-soaked and expand quickly. Under humid conditions, pale growth may appear near lesion edges. Stems can darken and fruit may develop firm brown areas.",
+    "causes": "Caused by the oomycete Phytophthora infestans. Cool, wet weather and prolonged leaf wetness can promote rapid spread.",
+    "prevention": "Avoid overhead watering when possible, provide airflow, remove volunteer tomato and potato plants, and monitor local late-blight alerts.",
+    "management": "Act promptly and seek local agricultural advice because the disease can spread quickly. Avoid moving wet suspect plant material and confirm the diagnosis."
+  },
+  "Tomato_Leaf_Mold": {
+    "plant": "Tomato",
+    "condition": "Leaf mold",
+    "symptoms": "Pale green or yellow patches may appear on the upper leaf surface, with olive-green to grayish, velvety growth on the underside. Severe cases can cause leaf curling and drop.",
+    "causes": "Usually associated with Passalora fulva, formerly called Fulvia fulva or Cladosporium fulvum. High humidity and poor airflow favor disease.",
+    "prevention": "Improve ventilation, reduce humidity in protected growing areas, avoid wetting foliage, and remove infected plant debris.",
+    "management": "Remove badly affected leaves when practical and improve airflow. Confirm the diagnosis, especially when symptoms occur alongside other leaf diseases."
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "plant": "Tomato",
+    "condition": "Septoria leaf spot",
+    "symptoms": "Many small, round spots develop on leaves, often with pale or gray centers and dark margins. Tiny dark fruiting structures may be visible in the spots; lower leaves are often affected first.",
+    "causes": "Caused by the fungus Septoria lycopersici. Spores can spread by splashing water and infected debris.",
+    "prevention": "Rotate crops, remove infected debris, use mulch to reduce soil splash, provide airflow, and avoid overhead watering when possible.",
+    "management": "Remove heavily affected lower leaves when practical and keep foliage dry. Confirm the diagnosis because several tomato leaf diseases look similar."
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "plant": "Tomato",
+    "condition": "Two-spotted spider mite damage",
+    "symptoms": "Leaves may develop fine pale stippling or a bronzed appearance. Fine webbing may be visible on leaf undersides or between plant parts; severe damage can cause leaf drop.",
+    "causes": "Feeding by two-spotted spider mites, Tetranychus urticae. Hot, dry conditions can favor mite outbreaks.",
+    "prevention": "Inspect leaf undersides regularly, reduce plant stress, conserve beneficial predators, and avoid unnecessary broad-spectrum insecticide use that may disrupt natural enemies.",
+    "management": "Confirm mites with close inspection of leaf undersides. Use integrated pest-management guidance and locally approved controls if needed; follow product labels."
+  }
+}

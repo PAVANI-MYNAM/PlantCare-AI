@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare AI | Video Analysis</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='CSS/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a class="brand" href="/">
+        <span class="brand-icon">🌿</span>
+        <span>PlantCare <b>AI</b></span>
+    </a>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <span class="nav-tag">Video Analysis</span>
+    </div>
+</nav>
+
+<main class="video-results">
+
+    <section class="section-heading">
+        <span class="eyebrow">PLANT HEALTH VIDEO ANALYSIS</span>
+        <h2>Video analysis results</h2>
+        <p>Results based on {{ frame_count }} sampled video frames.</p>
+    </section>
+
+    <section class="video-result-card">
+
+        <h3>Overall prediction</h3>
+        <h2>{{ predicted_class.replace("_", " ").replace("__", " ") }}</h2>
+
+        <p>
+            Average confidence among frames predicting this class:
+            <strong>{{ confidence }}%</strong>
+        </p>
+
+        <p>
+            Frames analyzed: <strong>{{ frame_count }}</strong>
+        </p>
+
+        <video controls class="result-video">
+            <source
+                <source src="{{ url_for('static', filename='uploads/' + video_filename) }}">
+                type="video/{{ video_filename.rsplit('.', 1)[-1] }}">
+            Your browser does not support video playback.
+        </video>
+
+    </section>
+
+    <section class="video-result-card">
+        <h3>Representative frame</h3>
+
+        <p>
+            This is the selected frame used for the visual explanation.
+        </p>
+
+        <div class="result-images">
+            <div>
+                <h4>Extracted frame</h4>
+                <img
+                    src="{{ url_for('static', filename='uploads/' + representative_image) }}"
+                    alt="Representative plant frame">
+            </div>
+
+            <div>
+                <h4>Grad-CAM explanation</h4>
+                <img
+                    src="{{ url_for('static', filename='uploads/' + gradcam_image) }}"
+                    alt="Grad-CAM heatmap overlay">
+            </div>
+        </div>
+    </section>
+
+    <section class="video-result-card">
+        <h3>Frame-wise predictions</h3>
+
+        <div class="frame-table-wrap">
+            <table class="frame-table">
+                <thead>
+                    <tr>
+                        <th>Frame</th>
+                        <th>Predicted condition</th>
+                        <th>Confidence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in frame_predictions %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td>
+                            {{ item.predicted_class.replace("_", " ").replace("__", " ") }}
+                        </td>
+                        <td>{{ item.confidence }}%</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="video-result-card">
+        <h3>AI plant-care advisory</h3>
+        <p>
+            Retrieved {{ retrieved_count }} relevant knowledge-base sections.
+        </p>
+
+        <div class="advisory-content">
+            {{ advisory_html | safe }}
+        </div>
+    </section>
+
+    <div class="video-back">
+        <a href="{{ url_for('main.home') }}" class="primary-btn">
+            Analyze another plant →
+        </a>
+    </div>
+
+    <p class="video-disclaimer">
+        This result is an AI-based prediction from sampled video frames,
+        not a laboratory-confirmed diagnosis. Image quality, lighting,
+        and frame selection can affect predictions.
+    </p>
+
+</main>
+
+<footer>
+    <a class="brand" href="/">
+        <span>🌿</span> PlantCare <b>AI</b>
+    </a>
+    <p>Growing healthier plants with the power of AI.</p>
+</footer>
+
+</body>
+</html>

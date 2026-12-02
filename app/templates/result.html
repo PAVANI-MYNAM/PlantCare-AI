@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare AI | Analysis Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="brand" href="/"><span class="brand-icon">🌿</span> PlantCare <b>AI</b></a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <span class="nav-tag">Your plant analysis</span>
+        </div>
+    </nav>
+
+    <main class="results-page">
+        <div class="results-heading">
+            <span class="eyebrow">✦ YOUR ANALYSIS IS READY</span>
+            <h1>Plant Health Report</h1>
+            <p>Here is what PlantCare AI found in your leaf image.</p>
+        </div>
+
+        <section class="prediction-card">
+            <div class="prediction-icon">🌿</div>
+            <div class="prediction-info">
+                <span class="result-label">PREDICTED CONDITION</span>
+                <h2>{{ predicted_class.replace('_', ' ').replace('  ', ' ') }}</h2>
+                <p>Model prediction based on the uploaded leaf image</p>
+            </div>
+            <div class="confidence">
+                <strong>{{ confidence }}%</strong>
+                <span>Confidence</span>
+            </div>
+        </section>
+
+        <section class="visual-section">
+            <div class="section-heading">
+                <span class="eyebrow">VISUAL EXPLANATION</span>
+                <h2>Understand the prediction</h2>
+                <p>Compare your leaf image with the model's Grad-CAM explanation.</p>
+            </div>
+            <div class="visual-grid">
+                <article class="visual-card">
+                    <h3>Original leaf image</h3>
+                    <img src="{{ url_for('static', filename='uploads/' + original_image) }}" alt="Uploaded leaf">
+                    <p>Your uploaded plant leaf</p>
+                </article>
+                <article class="visual-card">
+                    <h3>Grad-CAM explanation</h3>
+                    <img src="{{ url_for('static', filename='uploads/' + gradcam_image) }}" alt="Grad-CAM heatmap">
+                    <p>Highlighted regions influenced the model's prediction</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="advisory-card">
+            <div class="advisory-heading">
+                <div class="advisory-icon">✨</div>
+                <div>
+                    <span class="eyebrow">AI-POWERED PLANT GUIDANCE</span>
+                    <h2>PlantCare AI Advisory</h2>
+                    <p>Knowledge retrieved for your predicted condition: {{ retrieved_count }} chunks</p>
+                </div>
+            </div>
+            <div class="advisory-content">
+                {{ advisory_html | safe }}
+            </div>
+            <p class="disclaimer">
+                <strong>Important:</strong> This is an AI-generated image-based prediction,
+                not a laboratory-confirmed diagnosis. Consult a local agricultural expert
+                if symptoms persist or treatment is uncertain.
+            </p>
+        </section>
+
+        <div class="results-actions">
+            <a href="/" class="primary-btn">← Analyze another leaf</a>
+        </div>
+    </main>
+
+    <footer>
+        <a class="brand" href="/"><span>🌿</span> PlantCare <b>AI</b></a>
+        <p>Growing healthier plants with the power of AI.</p>
+    </footer>
+</body>
+</html>

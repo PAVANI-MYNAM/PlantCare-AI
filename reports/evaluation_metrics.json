@@ -1,0 +1,8 @@
+{
+    "test_loss": 0.30127832293510437,
+    "test_accuracy": 0.9059967585089141,
+    "macro_f1_score": 0.8991024918356086,
+    "weighted_f1_score": 0.9054660532072463,
+    "total_test_images": 3085,
+    "number_of_classes": 15
+}

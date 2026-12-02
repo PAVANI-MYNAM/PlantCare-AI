@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PlantCare AI | Smart Plant Health</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='CSS/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <a class="brand" href="/">
+            <span class="brand-icon">🌿</span>
+            <span>PlantCare <b>AI</b></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#how-it-works">How it works</a>
+            <span class="nav-tag">AI Powered Plant Health</span>
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    ✦ SMARTER PLANT CARE STARTS HERE
+                </span>
+
+                <h1>
+                    Healthy plants.<br>
+                    <span>Happier tomorrow.</span>
+                </h1>
+
+                <p>
+                    Detect plant diseases, understand what your leaves
+                    are telling you, and get AI-powered guidance to
+                    care for your plants.
+                </p>
+
+                <a href="#analyze" class="primary-btn">
+                    Upload your plant <span>→</span>
+                </a>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>15</strong>
+                        <small>Disease classes</small>
+                    </div>
+
+                    <div>
+                        <strong>AI</strong>
+                        <small>Powered analysis</small>
+                    </div>
+
+                    <div>
+                        <strong>24/7</strong>
+                        <small>Plant guidance</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+
+                <div class="hero-circle"></div>
+
+                <div class="hero-leaf">🌱</div>
+
+                <div class="floating-note note-one">
+                    ✦ AI disease detection
+                </div>
+
+                <div class="floating-note note-two">
+                    🌿 Better plant care
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Combined Image and Video Upload Section -->
+        <section class="analyze-section" id="analyze">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    PLANT HEALTH ANALYSIS
+                </span>
+
+                <h2>Upload your plant media</h2>
+
+                <p>
+                    Choose an image or video to identify possible
+                    plant diseases.
+                </p>
+
+            </div>
+
+
+            <form id="media-form"
+                  action="{{ url_for('main.predict') }}"
+                  method="POST"
+                  enctype="multipart/form-data">
+
+
+                <!-- Upload Options -->
+                <div class="upload-options">
+
+                    <button type="button"
+                            id="choose-image"
+                            class="upload-option">
+
+                        <span>📷</span>
+
+                        <strong>Upload Image</strong>
+
+                        <small>JPG, JPEG, PNG</small>
+
+                    </button>
+
+
+                    <button type="button"
+                            id="choose-video"
+                            class="upload-option">
+
+                        <span>🎥</span>
+
+                        <strong>Upload Video</strong>
+
+                        <small>MP4, MOV, AVI</small>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Image Input -->
+                <input type="file"
+                       id="image"
+                       name="image"
+                       accept=".jpg,.jpeg,.png"
+                       hidden>
+
+
+                <!-- Video Input -->
+                <input type="file"
+                       id="video"
+                       name="video"
+                       accept=".mp4,.mov,.avi"
+                       hidden>
+
+
+                <!-- Media Preview -->
+                <div id="media-preview"
+                     class="media-preview"
+                     style="display:none;">
+
+                    <img id="image-preview"
+                         alt="Selected plant image"
+                         style="display:none;">
+
+                    <video id="video-preview"
+                           controls
+                           style="display:none;">
+                    </video>
+
+                    <p id="selected-filename"></p>
+
+                    <button type="button"
+                            id="remove-media">
+                        Remove selected file
+                    </button>
+
+                </div>
+
+
+                <!-- Question -->
+                <div class="question-area">
+
+                    <label for="question">
+                        Ask a question (optional)
+                    </label>
+
+                    <textarea
+                        id="question"
+                        name="question"
+                        rows="3"
+                        placeholder="Ask about symptoms, causes, prevention or treatment..."></textarea>
+
+                </div>
+
+
+                <!-- Analyze Button -->
+                <button type="submit"
+                        id="analyze-button"
+                        class="primary-btn">
+
+                    Analyze Plant
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- How It Works Section -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    SIMPLE. SMART. USEFUL.
+                </span>
+
+                <h2>How PlantCare AI works</h2>
+
+                <p>
+                    From a leaf photo to actionable plant-care guidance.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <article class="step-card">
+
+                    <span>01</span>
+
+                    <div class="step-icon">📷</div>
+
+                    <h3>Upload a leaf</h3>
+
+                    <p>
+                        Share a clear photo or video of the affected
+                        or healthy plant.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span>02</span>
+
+                    <div class="step-icon">🧠</div>
+
+                    <h3>AI detects</h3>
+
+                    <p>
+                        Our deep-learning model predicts the likely
+                        plant condition.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span>03</span>
+
+                    <div class="step-icon">🌿</div>
+
+                    <h3>Get guidance</h3>
+
+                    <p>
+                        Explore visual explanations and knowledge-based
+                        AI advice.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <a class="brand" href="/">
+            <span>🌿</span>
+            PlantCare <b>AI</b>
+        </a>
+
+        <p>
+            Growing healthier plants with the power of AI.
+        </p>
+
+    </footer>
+
+
+    <!-- Combined Image and Video JavaScript -->
+    <script>
+
+        const imageInput = document.getElementById("image");
+        const videoInput = document.getElementById("video");
+
+        const chooseImage = document.getElementById("choose-image");
+        const chooseVideo = document.getElementById("choose-video");
+
+        const mediaForm = document.getElementById("media-form");
+        const mediaPreview = document.getElementById("media-preview");
+
+        const imagePreview = document.getElementById("image-preview");
+        const videoPreview = document.getElementById("video-preview");
+
+        const selectedFilename =
+            document.getElementById("selected-filename");
+
+        const removeMedia = document.getElementById("remove-media");
+
+        let selectedType = null;
+
+
+        // Open image selector
+        chooseImage.addEventListener("click", () => {
+
+            videoInput.value = "";
+
+            videoPreview.pause();
+            videoPreview.removeAttribute("src");
+            videoPreview.load();
+
+            videoPreview.style.display = "none";
+
+            imageInput.click();
+
+        });
+
+
+        // Open video selector
+        chooseVideo.addEventListener("click", () => {
+
+            imageInput.value = "";
+
+            imagePreview.removeAttribute("src");
+            imagePreview.style.display = "none";
+
+            videoInput.click();
+
+        });
+
+
+        // Image selection
+        imageInput.addEventListener("change", () => {
+
+            const file = imageInput.files[0];
+
+            if (!file) return;
+
+            const extension =
+                file.name.split(".").pop().toLowerCase();
+
+            if (!["jpg", "jpeg", "png"].includes(extension)) {
+
+                alert("Please select a JPG, JPEG or PNG image.");
+
+                imageInput.value = "";
+                selectedType = null;
+
+                return;
+
+            }
+
+            if (file.size > 10 * 1024 * 1024) {
+
+                alert("Image size must be less than 10 MB.");
+
+                imageInput.value = "";
+                selectedType = null;
+
+                return;
+
+            }
+
+            selectedType = "image";
+
+            imagePreview.src = URL.createObjectURL(file);
+
+            imagePreview.style.display = "block";
+            videoPreview.style.display = "none";
+
+            mediaPreview.style.display = "block";
+
+            selectedFilename.textContent = file.name;
+
+        });
+
+
+        // Video selection
+        videoInput.addEventListener("change", () => {
+
+            const file = videoInput.files[0];
+
+            if (!file) return;
+
+            const extension =
+                file.name.split(".").pop().toLowerCase();
+
+            if (!["mp4", "mov", "avi"].includes(extension)) {
+
+                alert("Please select an MP4, MOV or AVI video.");
+
+                videoInput.value = "";
+                selectedType = null;
+
+                return;
+
+            }
+
+            if (file.size > 100 * 1024 * 1024) {
+
+                alert("Video size must be less than 100 MB.");
+
+                videoInput.value = "";
+                selectedType = null;
+
+                return;
+
+            }
+
+            selectedType = "video";
+
+            videoPreview.src = URL.createObjectURL(file);
+
+            videoPreview.style.display = "block";
+            imagePreview.style.display = "none";
+
+            mediaPreview.style.display = "block";
+
+            selectedFilename.textContent = file.name;
+
+        });
+
+
+        // Remove selected media
+        removeMedia.addEventListener("click", () => {
+
+            imageInput.value = "";
+            videoInput.value = "";
+
+            imagePreview.removeAttribute("src");
+
+            videoPreview.pause();
+            videoPreview.removeAttribute("src");
+            videoPreview.load();
+
+            imagePreview.style.display = "none";
+            videoPreview.style.display = "none";
+
+            mediaPreview.style.display = "none";
+
+            selectedFilename.textContent = "";
+
+            selectedType = null;
+
+        });
+
+
+        // Select correct Flask backend route
+        mediaForm.addEventListener("submit", (event) => {
+
+            if (!selectedType) {
+
+                event.preventDefault();
+
+                alert("Please upload a plant image or video.");
+
+                return;
+
+            }
+
+            if (selectedType === "image") {
+
+                mediaForm.action =
+                    "{{ url_for('main.predict') }}";
+
+            } else {
+
+                mediaForm.action =
+                    "{{ url_for('main.predict_video') }}";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
